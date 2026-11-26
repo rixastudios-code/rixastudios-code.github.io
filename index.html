@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rixa Studios | Maltese Games & Heritage</title>
+<meta name="description" content="Rixa Studios is an independent Maltese game studio celebrating language, culture and heritage through interactive games.">
+<meta name="theme-color" content="#183c48">
+
+<style>
+:root {
+    --blue: #183c48;
+    --cream: #f7f3eb;
+    --gold: #b58b50;
+    --ink: #263b40;
+    --muted: #657477;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    max-width: 1150px;
+    margin: auto;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blue);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    background: var(--blue);
+    color: var(--cream);
+    padding: 100px 24px;
+    text-align: center;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #d7b986;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 78px);
+    margin: 22px 0;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 24px auto 35px;
+    color: #e1e7e5;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 75px 24px;
+}
+
+.section-label {
+    color: #8c6938;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 12px 0 25px;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    background: #fffdf8;
+    border: 1px solid #e5ddd0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.game-art {
+    background: radial-gradient(
+        ellipse at center,
+        #f2d6a0,
+        #b58b50
+    );
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px;
+}
+
+.game-title {
+    font-family: Georgia, serif;
+    color: #593919;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.game-title span {
+    display: block;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.game-info {
+    padding: 40px;
+}
+
+.game-info h3 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #eee8db;
+    color: #735a36;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.about {
+    border-top: 1px solid #ddd5c7;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+footer {
+    background: var(--blue);
+    color: var(--cream);
+    padding: 45px 24px;
+    text-align: center;
+}
+
+footer a {
+    color: #e7c894;
+    text-decoration: none;
+    margin: 8px 12px;
+    display: inline-block;
+}
+
+footer small {
+    color: #bdccce;
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .game {
+        grid-template-columns: 1fr;
+    }
+
+    .game-art {
+        min-height: 260px;
+    }
+
+    .game-info {
+        padding: 28px;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">RIXA STUDIOS</div>
+    <nav>
+        <a href="#games">Our Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero">
+    <div class="eyebrow">Independent Maltese Game Studio</div>
+
+    <h1>Rooted in culture.<br>Made for play.</h1>
+
+    <p>
+        Discover games inspired by the language,
+        stories and traditions of the Maltese Islands.
+        Celebrating our heritage, one game at a time.
+    </p>
+
+    <a class="button" href="#games">Discover Our Games</a>
+</div>
+
+<section id="games">
+
+    <div class="section-label">Our Games</div>
+    <h2>Discover a world of words.</h2>
+
+    <article class="game">
+
+        <div class="game-art">
+            <div class="game-title">
+                <span>✦</span>
+                Il-Kelma<br>tal-Aħħar
+                <span>❧</span>
+            </div>
+        </div>
+
+        <div class="game-info">
+
+            <div class="status">Android · Closed Testing</div>
+
+            <h3>Il-Kelma tal-Aħħar</h3>
+
+            <p>
+                A strategic word game celebrating
+                the richness of the Maltese language
+                and Gozitan dialect.
+            </p>
+
+            <p>
+                Challenge your knowledge, discover
+                traditional expressions and use tactical
+                cards to outsmart your challenges.
+            </p>
+
+            <p>
+                The game is currently in closed testing
+                on Google Play.
+            </p>
+
+            <a class="button"
+               href="https://play.google.com/store/apps/details?id=com.rixastudios.ilkelmatalahhar">
+                View on Google Play
+            </a>
+
+            <p style="font-size:12px;color:#657477;">
+                Access is currently limited to approved testers.
+            </p>
+
+        </div>
+    </article>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="section-label">Our Story</div>
+
+    <h2>Small studio. Meaningful games.</h2>
+
+    <p>
+        Rixa Studios is an independent game studio
+        inspired by the Maltese Islands.
+    </p>
+
+    <p>
+        Our mission is to preserve and celebrate
+        language, culture and heritage through
+        engaging digital experiences, bringing
+        traditional knowledge to new generations.
+    </p>
+
+    <p>Made with passion in Malta.</p>
+
+</section>
+
+</main>
+
+<footer id="contact">
+
+    <div style="font-family:Georgia,serif;
+                font-size:25px;letter-spacing:3px;">
+        RIXA STUDIOS
+    </div>
+
+    <p>Language. Culture. Play.</p>
+
+    <a href="mailto:rixastudios@gmail.com">Contact Us</a>
+
+    <a href="https://rixastudios-code.github.io/rixa-privacy/">
+        Privacy Policy
+    </a>
+
+    <p>
+        <small>© 2026 Rixa Studios. All rights reserved.</small>
+    </p>
+
+</footer>
+
+</body>
+</html>
